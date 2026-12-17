@@ -19,6 +19,7 @@
 - Autorização validada no servidor e por RLS.
 - Segredos só em `.env` (fora do Git). A chave de serviço do Supabase nunca vai para o navegador.
 - Não altere um teste ou valor esperado para fazê-lo passar. Sem condições por ID de caso.
+- npm run test roda sem rede e sem .env; teste que bate no Supabase real é INT, SEC ou UC-018, usa o sufixo .integration.test.ts e roda em npm run test:integration, no fim de cada task e antes da entrega, não a cada passo. Teste de domínio, factory e motor não faz query; teste UC usa fake em memória quando precisar de persistência, salvo os marcados como integração no TESTS.md. Nenhum teste cria cliente Supabase por conta própria: o acesso passa pelos clientes de shared/infra, e a chave de serviço nunca aparece em teste que rode no navegador.
 
 ## Nomenclatura e organização
 - Use a linguagem ubíqua do negócio, em português, com os termos do `playbook.md`, do `dados.json` e do `PRD.md`: `Cotacao`, `Negociacao`, `Adesao`, `Mensalidade`, `Participacao`, `Adicional`, `TabelaDePrecos`.

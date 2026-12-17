@@ -9,7 +9,7 @@
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "test:watch": "vitest",
+    "test:integration": "vitest run --config vitest.integration.config.mts",
     "db:seed": "node --env-file=.env --import tsx scripts/seed.ts"
   },
   "dependencies": {

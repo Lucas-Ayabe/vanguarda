@@ -18,12 +18,12 @@ Abra http://localhost:3000.
 Outros comandos:
 
 ```bash
-npm run test        # roda a suíte Vitest uma vez
-npm run test:watch  # roda a suíte em observação
-npm run typecheck   # checagem completa do TypeScript
-npm run lint        # ESLint
-npm run build       # build de produção
-npm run start       # serve o build de produção localmente
+npm run test              # roda a suíte sem rede e sem .env
+npm run test:integration  # roda os testes de integracao com o Supabase real
+npm run typecheck         # checagem completa do TypeScript
+npm run lint              # ESLint
+npm run build             # build de produção
+npm run start             # serve o build de produção localmente
 ```
 
 ## Variáveis de ambiente
