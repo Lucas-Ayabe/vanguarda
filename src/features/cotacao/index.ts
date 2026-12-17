@@ -1,4 +1,6 @@
+export { cotar } from "./domain/cotar";
 export { criarErro, MENSAGENS_ERROS } from "./domain/erros";
+export { criarGerarCotacao } from "./use-cases/gerar-cotacao";
 export type {
   CodigoErro,
   CotacaoErroOutput,
@@ -12,4 +14,5 @@ export type {
   PlanoCotadoOutput,
   ParticipacaoOutput,
 } from "./domain/contratos";
+export type { CotacaoRepository } from "./use-cases/gerar-cotacao";
 export type { RetratoCotacao } from "./domain/retrato";
