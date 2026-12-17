@@ -46,6 +46,9 @@ export default async function PaginaNegociacoes() {
                       </select>
                       <button type="submit">Mover</button>
                     </form>
+                    <a href={`/painel/negociacoes/${n.id}/cotacao`} className="botao-cotar">
+                      Cotar
+                    </a>
                   </li>
                 ))}
               </ul>

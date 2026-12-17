@@ -24,13 +24,13 @@ export default async function LayoutConfiguracao({
             {sessao.perfil.base.nome}
           </span>
         </div>
-        <form action={sairAction}>
-          <button type="submit">Sair</button>
-        </form>
+        <nav className="menu-painel">
+          <a href="/inicio">Início</a>
+          <a href="/painel/negociacoes">Negociações</a>
+          <a href="/nova-negociacao">Nova negociação</a>
+          <a href="/configuracao">Configuração</a>
+        </nav>
       </header>
-      <nav className="menu-configuracao">
-        <a href="/configuracao">Catálogo</a>
-      </nav>
       {children}
     </div>
   );
